@@ -1,0 +1,69 @@
+body{
+    background-color:#FD7979;
+    padding: 0;
+    margin: 0;
+}
+.heading{text-align: center;
+color: #FEEAC9;
+font-size: 10vmin}
+.main{
+    width: 100%;
+}
+.section{
+    justify-content: center;
+    
+    display: grid;
+    grid-template-columns:10vw 10vw 10vw;
+     grid-template-rows:10vw 10vw 10vw;
+     grid-gap: 1vw;
+     
+}
+.button{
+    text-align: center;
+}
+.boxes{
+    border-radius: 2vw;
+    background-color: #FDACAC;
+    color: #FEEAC9;
+    font-size: 7vw;
+}
+.messagecont{
+    text-align: center;
+    margin: 20px;
+}
+.hide{
+    display: none;
+}
+#message-btn{
+height: 5vh;
+width: 25vmin;
+background-color: #FEEAC9;
+color: #FD7979;
+font-weight:600;
+margin: 20px;
+font-size: .9rem;
+}
+#message-btn:hover{
+    background-color: #FDACAC;
+}
+.btn{
+    text-align: center;
+}
+.button{
+   height: 5vh;
+width:10rem;
+background-color: #FEEAC9;
+color: #FD7979;
+font-weight:600;
+margin: 20px;
+font-size: .9rem;
+
+}
+.button:hover{
+        background-color: #FDACAC;
+
+}
+#message{
+    font-size: 5vw;
+    color: #FFCDC9;
+}
